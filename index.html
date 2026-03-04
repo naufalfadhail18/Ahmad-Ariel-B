@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Creative Director & Developer</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons (Modern & Clean) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Smooth Scroll Wrapper -->
+    <div class="main-wrapper">
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="#" class="logo">AHMAD<span> ARIEL.</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#contact" class="nav-btn">Start a Project</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h5 class="reveal-text">F1G124057</h5>
+                    <h1 class="hero-title">
+                        AHMAD <span class="italic">ARIEL</span>
+                        B.
+                    </h1>
+                    <p class="hero-desc">
+                        Saya seorang mahasiswa Program Studi Ilmu Komputer yang fokus pada pengembangan perangkat lunak,
+                        algoritma, dan solusi digital inovatif.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#work" class="btn primary-btn">View My Work</a>
+                        <a href="#about" class="btn outline-btn">The Story</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-background"></div>
+        </section>
+
+        <!-- Stats Section (Modern Thin Cards) -->
+        <section class="stats">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>40+</h3>
+                    <p>Completed Projects</p>
+                </div>
+                <div class="stat-item">
+                    <h3>12</h3>
+                    <p>Design Awards</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section (Bento Grid) -->
+        <section id="work" class="work">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Selected Works</h2>
+                    <p>Beberapa proyek kurasi yang mendefinisikan standar saya.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <div class="bento-card large"
+                        style="background-image: url('https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000')">
+                        <div class="card-overlay">
+                            <span class="category">Brand Identity</span>
+                            <h3>Ethereal Luxury Fashion</h3>
+                        </div>
+                    </div>
+                    <div class="bento-card medium"
+                        style="background-image: url('https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1000')">
+                        <div class="card-overlay">
+                            <span class="category">Web Design</span>
+                            <h3>Minimalist Architecture</h3>
+                        </div>
+                    </div>
+                    <div class="bento-card small"
+                        style="background-image: url('https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1000')">
+                        <div class="card-overlay">
+                            <span class="category">UI/UX</span>
+                            <h3>Fintech App</h3>
+                        </div>
+                    </div>
+                    <div class="bento-card wide"
+                        style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1000')">
+                        <div class="card-overlay">
+                            <span class="category">Development</span>
+                            <h3>SaaS Dashboard</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-text">
+                        <h2 class="section-title">Let's build your <br> dream project.</h2>
+                        <p>Tertarik untuk berkolaborasi? Kirimkan pesan dan mari bicara.</p>
+
+                        <div class="social-links">
+                            <a href="#">Instagram</a>
+                            <a href="#">LinkedIn</a>
+                            <a href="#">Dribbble</a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form">
+                        <div class="input-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="input-group">
+                            <textarea placeholder="Your Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <p>&copy; 2024 PORTFOLIO. All Rights Reserved.</p>
+                    <p>Built with <span style="color: #D4AF37;">♥</span> for Excellence.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Script for Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
